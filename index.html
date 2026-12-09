@@ -655,6 +655,10 @@ function renderCell(v){
   if(v==="GF") return '<span class="cell-gf">GF</span>';
   return v;
 }
+// Show latest month first (table scrolls horizontally): reverse columns and values once
+PROGRESS_COLUMNS.reverse();
+Object.values(PROGRESS_DATA).forEach(d=>{ d.rows.forEach(r=>{ if(r.vals) r.vals.reverse(); }); d.avg.vals.reverse(); });
+PROGRESS_BOTH_AVG.vals.reverse();
 function towerRowId(projName, towerLabel){
   const num = (towerLabel.match(/\d+/)||['?'])[0];
   const projNum = projName.includes('2') ? 2 : 1;
