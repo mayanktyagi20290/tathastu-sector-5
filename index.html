@@ -331,7 +331,7 @@
 <div class="wrap">
   <header class="site">
     <div class="eyebrow"><span class="dot"></span>Site Diary — Tathastu Sector 5, Sohna, Gurugram</div>
-    <h1 class="title">Tathastu 1 &amp; 2<span class="sm">Construction Progress Dashboard · Live photo log Jan 2024 – Oct 2026</span></h1>
+    <h1 class="title">Tathastu 1 &amp; 2<span class="sm">Construction Progress Dashboard · Live photo log Jan 2024 – Dec 2026</span></h1>
     <div class="meta-row">
       <span>Towers tracked: <b>14</b></span>
       <span>Combined avg. progress: <b>92%</b></span>
@@ -352,15 +352,16 @@
   <section class="whatsnew" id="whats-new">
     <div class="wn-head">
       <h2>What's New · October 2026</h2>
-      <span class="wn-date">Builder update <b>07 Oct 2026</b> vs 18 Sep 2026</span>
+      <span class="wn-date">Builder update <b>01 Dec 2026</b> vs 07 Oct 2026</span>
     </div>
     <ul class="wn-list">
-      <li><span class="tw">T2 · Tower 6</span>Structure up from 10th to <b>11th floor</b> (+1 floor). MEP still listed as work in progress; no finishing activities listed yet.</li>
-      <li class="flat"><span class="tw">T1 · Tower 1</span><span class="dim">Still at 11th floor, same as 18 Sep. Paint, waterproofing &amp; internal plumbing continue.</span></li>
-      <li><span class="tw">Payment demand</span>New demand raised for <b>Tathastu 1 · Tower 2</b>; payments now at <b>95% paid</b> (up from 85%). Avg paid: T1 90.9%, combined 90.4%.</li>
-      <li class="flat"><span class="tw">Other 12 towers</span><span class="dim">No change: finishing and MEP work same as last update.</span></li>
+      <li><span class="tw">T1 · Tower 1</span>Structure up from 11th to <b>15th floor level slab</b> (+4 floors). Finishing and MEP work in progress.</li>
+      <li><span class="tw">T2 · Tower 6</span>Foundation completed; <b>14th-floor slab</b> (pour 1 &amp; 2) steel binding completed (up from 11th floor). Structure and MEP in progress.</li>
+      <li><span class="tw">Tower configuration</span>All towers <b>G/S + 21</b>, except <b>T1 · Tower 4 = G/S + 22</b>.</li>
+      <li><span class="tw">Payment demand</span>Demand raised for <b>T1 · Tower 2</b>; now <b>95% paid</b> (up from 85%).</li>
+      <li class="flat"><span class="tw">Other towers</span><span class="dim">Structure completed; finishing and MEP in progress (builder now lists these as one line).</span></li>
     </ul>
-    <div class="wn-foot">New: 14 site photos dated 07 Oct 2026 in the Photo Timeline · Item marked <span class="new-tag" style="margin-left:0">NEW</span> in Current Status. Progress Tracker has a new Oct-26 column (T2 Tower 6 → 11 floors, from the builder's 07 Oct update).</div>
+    <div class="wn-foot">Progress Tracker has a new Dec-26 column (T1 Tower 1 → 15, T2 Tower 6 → 14 floors). Source: builder update dated 01 Dec 2026.</div>
   </section>
 
   <div class="tabs">
@@ -483,7 +484,8 @@ const PROGRESS_COLUMNS = [
   { label: "Jun-26", sub: "Aft 15" },
   { label: "Aug-26", sub: "Aft 15" },
   { label: "Sep-26", sub: "18 Sep" },
-  { label: "Oct-26", sub: "07 Oct" }
+  { label: "Oct-26", sub: "07 Oct" },
+  { label: "Dec-26", sub: "01 Dec" }
 ];
 
 const PROGRESS_DATA = {
@@ -492,28 +494,28 @@ const PROGRESS_DATA = {
       { tower: "Tower 3", done: 100, paid: 95.0, vals: null },
       { tower: "Tower 4", done: 100, paid: 95.0, vals: null },
       { tower: "Tower 8", done: 100, paid: 95.0, vals: null },
-      { tower: "Tower 5", done: 100, paid: 95.0, vals: [16,17,"C","C","C","C","C","C","C","C","C","C","C"] },
-      { tower: "Tower 6", done: 100, paid: 95.0, vals: [19,21,"C","C","C","C","C","C","C","C","C","C","C"] },
-      { tower: "Tower 7", done: 100, paid: 95.0, vals: [11,11,12,12,12,15,19,19,"C","C","C","C","C"] },
-      { tower: "Tower 2", done: 100, paid: 95.0, vals: [6,8,9,10,11,15,19,19,"C","C","C","C","C"] },
-      { tower: "Tower 1", done: 50,  paid: 62.5, vals: ["GF","GF","GF","GF",1,5,7,7,7,7,9,11,11] }
+      { tower: "Tower 5", done: 100, paid: 95.0, vals: [16,17,"C","C","C","C","C","C","C","C","C","C","C","C","C"] },
+      { tower: "Tower 6", done: 100, paid: 95.0, vals: [19,21,"C","C","C","C","C","C","C","C","C","C","C","C","C"] },
+      { tower: "Tower 7", done: 100, paid: 95.0, vals: [11,11,12,12,12,15,19,19,"C","C","C","C","C","C"] },
+      { tower: "Tower 2", done: 100, paid: 95.0, vals: [6,8,9,10,11,15,19,19,"C","C","C","C","C","C"] },
+      { tower: "Tower 1", done: 50,  paid: 62.5, vals: ["GF","GF","GF","GF",1,5,7,7,7,7,9,11,11,15] }
     ],
-    avg: { done: 94, paid: 90.9, vals: [118,123,131,132,134,145,155,155,161,161,163,165,165] }
+    avg: { done: 94, paid: 90.9, vals: [118,123,131,132,134,145,155,155,161,161,163,165,165,169] }
   },
   "Tathastu 2": {
     rows: [
       { tower: "Tower 3", done: 100, paid: 95.0, vals: null },
       { tower: "Tower 4", done: 100, paid: 95.0, vals: null },
       { tower: "Tower 5", done: 100, paid: 95.0, vals: null },
-      { tower: "Tower 2", done: 100, paid: 95.0, vals: [11,12,13,13,13,13,19,19,"C","C","C","C","C"] },
-      { tower: "Tower 1", done: 100, paid: 95.0, vals: [7,8,10,10,10,10,19,19,"C","C","C","C","C"] },
-      { tower: "Tower 6", done: 45,  paid: 62.5, vals: [2,2,4,4,5,5,6,6,7,5,7,10,11] }
+      { tower: "Tower 2", done: 100, paid: 95.0, vals: [11,12,13,13,13,13,19,19,"C","C","C","C","C","C"] },
+      { tower: "Tower 1", done: 100, paid: 95.0, vals: [7,8,10,10,10,10,19,19,"C","C","C","C","C","C"] },
+      { tower: "Tower 6", done: 45,  paid: 62.5, vals: [2,2,4,4,5,5,6,6,7,5,7,10,11,14] }
     ],
-    avg: { done: 91, paid: 89.6, vals: [86,88,93,93,94,94,110,110,117,115,117,120,121] }
+    avg: { done: 91, paid: 89.6, vals: [86,88,93,93,94,94,110,110,117,115,117,120,121,124] }
   }
 };
 
-const PROGRESS_BOTH_AVG = { done: 92, paid: 90.4, vals: [204,211,224,225,228,239,265,265,278,276,280,285,286] };
+const PROGRESS_BOTH_AVG = { done: 92, paid: 90.4, vals: [204,211,224,225,228,239,265,265,278,276,280,285,286,293] };
 
 const PROGRESS_LEGEND = "PB = Plinth Beam · PM = Parpet Mumty · EF = EarthFilling · OM = OHT Machine room · GF = Ground Floor · ✓ = Completed";
 
@@ -521,14 +523,14 @@ const PROGRESS_LEGEND = "PB = Plinth Beam · PM = Parpet Mumty · EF = EarthFill
 <script>
 // Current work-status snapshot per tower, as published on
 // https://www.tathastu.co/construction-update/tathastu-5
-const STATUS_DATE = "7 October 2026";
+const STATUS_DATE = "1 December 2026";
 
 const STATUS_DATA = {
   "Tathastu 1": {
     1: {
-      structure: "Completed up to 11th Floor",
-      finishing: ["Paint", "Waterproofing"],
-      mep: ["Internal Plumbing"]
+      structure: "15th-floor level slab in progress",
+      finishing: ["Work In Progress"],
+      mep: ["Work In Progress"]
     },
     2: {
       structure: "Completed",
@@ -593,15 +595,16 @@ const STATUS_DATA = {
       mep: ["Internal Plumbing", "External Plumbing", "Fire-Fighting"]
     },
     6: {
-      structure: "Completed up to 11th Floor",
+      structure: "Foundation completed · 14th-floor slab (pour 1 & 2) steel binding completed",
       finishing: [],
-      mep: ["Work In Progress"]
+      mep: ["Structure & MEP Work In Progress"]
     }
   }
 };
 
 // Items that are new since the previous builder update (18 September 2026)
-const STATUS_NEW = {"Tathastu 1": {}, "Tathastu 2": {"6": ["Completed up to 11th Floor"]}};
+const STATUS_NEW = {"Tathastu 1": {"1": ["15th-floor level slab in progress"]}, "Tathastu 2": {"6": ["Foundation completed · 14th-floor slab (pour 1 & 2) steel binding completed"]}};
+const TOWER_CONFIG = {"Tathastu 1": {4: "G/S + 22"}, "Tathastu 2": {}}; // all other towers G/S + 21
 
 </script>
 <script>
@@ -716,7 +719,7 @@ function buildStatusCard(projName, towerNum, s){
     : '';
   return `
   <div class="status-card" id="status-t${projNum}-${towerNum}">
-    <h4>Tower ${towerNum}<span class="pj">${projName}</span></h4>${newList.length?'<div class="upd-flag">Updated since 18 Sep</div>':''}
+    <h4>Tower ${towerNum}<span class="pj">${projName} · ${(TOWER_CONFIG[projName]||{})[towerNum]||"G/S + 21"}</span></h4>${newList.length?'<div class="upd-flag">Updated since 07 Oct</div>':''}
     <div class="status-block"><div class="lbl">Structure</div>${structureBadge}</div>
     ${finishing}
     ${mep}
